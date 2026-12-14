@@ -1,0 +1,20 @@
+{
+  "name": "Guia do Turista Brasil",
+  "short_name": "GuiaTurista",
+  "description": "Consultor inteligente de viagens com rotas, clima e guia turístico gerado com Python e IA.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#1e40af",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
